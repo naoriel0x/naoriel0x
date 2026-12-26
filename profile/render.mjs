@@ -96,7 +96,7 @@ function logo(slug, x, y, size, color) {
 }
 
 async function facePixels() {
-  const file = new URL("avatar.png", root);
+  const file = new URL("avatar.jpeg", root);
   const size = 40;
   if (!existsSync(file)) {
     return Array.from({ length: size * size }, (_, i) => {
