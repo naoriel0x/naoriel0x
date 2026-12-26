@@ -1,0 +1,38 @@
+{
+  "username": "naoriel0x",
+  "name": "DEVANDRA",
+  "role": "Physics student exploring cybersecurity and digital forensics",
+  "location": "Tangerang Selatan, Indonesia",
+  "avatarCrop": { "x": 0.19, "y": 0.21, "size": 0.8 },
+  "avatarGamma": 1.35,
+  "backgroundTolerance": 0.09,
+  "terminal": { "user": "devandra", "host": "arch", "since": "2023", "os": "Arch Linux", "role": "Physics student", "focus": "Cybersecurity, digital forensics" },
+  "about": [
+    { "message": "Shipped Beadar, a scam free scholarship radar with link scanning", "date": "December 2026" },
+    { "message": "Shipped RAJAWALI, a security system for the Kartika Cyber Hackathon", "date": "November 2026" },
+    { "message": "Built WitnessChain, top 100 project at Google JuaraVibeCoding", "date": "2026" },
+    { "message": "Started my tech journey", "date": "2023" }
+  ],
+  "stack": [
+    ["Next.js", "nextdotjs"], ["React", "react"], ["TypeScript", "typescript"], ["Astro", "astro"],
+    ["Python", "python"], ["Three.js", "threedotjs"], ["Supabase", "supabase"], ["Google Cloud", "googlecloud"],
+    ["Arduino", "arduino"], ["Linux", "linux"], ["Git", "git"], ["Wireshark", "wireshark"],
+    ["Burp Suite", "burpsuite"], ["Volatility", "volatility"], ["Sleuth Kit", "sleuthkit"], ["Figma", "figma"]
+  ],
+  "projects": [
+    { "name": "RAJAWALI", "url": "https://github.com/naoriel0x/RAJAWALI0001", "description": "Defensive deception platform that detects reconnaissance and runs honeypot services.", "language": "Python", "tags": ["FastAPI", "Go", "Next.js"] },
+    { "name": "Beadar", "url": "https://github.com/naoriel0x/BeadarHackathon", "description": "Scam free scholarship radar with link scanning.", "language": "", "tags": ["Scholarships", "Link scanning"] },
+    { "name": "WitnessChain", "url": "https://github.com/naoriel0x/googleEvent1.0", "description": "Helps people document rights violations through an AI interview and a PDF report.", "language": "TypeScript", "tags": ["Next.js", "Gemini", "Supabase"] },
+    { "name": "Portfolio", "url": "https://devandraelsyadam.netlify.app", "description": "My personal portfolio website.", "language": "", "tags": ["Website"] }
+  ],
+  "links": [
+    { "label": "Instagram", "url": "https://www.instagram.com/dvnaels/", "icon": "instagram" },
+    { "label": "GitHub", "url": "https://github.com/naoriel0x", "icon": "github" },
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/devandraelsyadam/", "icon": "linkedin" },
+    { "label": "Email", "url": "mailto:devandraelsyadam1@gmail.com", "icon": "gmail" }
+  ],
+  "themes": {
+    "light": { "card": "#F3F7FC", "border": "#D3E0F0", "text": "#0B121E", "sub": "#5A687A", "squares": ["#E2EAF5", "#BFD7F7", "#7FB0F0", "#1A6FE0", "#0A4899"], "face": ["#CFE0F8", "#AFCDF5", "#8AB7F2", "#5C99EC", "#2F7CE4", "#1560C4", "#0A4899"] },
+    "dark": { "card": "#0A0E14", "border": "#1A2536", "text": "#F3F7FC", "sub": "#8F9CB0", "squares": ["#101A2A", "#0D2F5A", "#12529A", "#1A7FE0", "#5AB4FF"], "face": ["#17407A", "#1B549C", "#1A6FC8", "#2186E8", "#469FFA", "#78BEFF", "#C2E3FF"] }
+  }
+}
