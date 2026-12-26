@@ -3,7 +3,7 @@
   "name": "DEVANDRA",
   "role": "Physics student exploring cybersecurity and digital forensics",
   "location": "Tangerang Selatan, Indonesia",
-  "avatarCrop": { "x": 0.19, "y": 0.21, "size": 0.8 },
+  "avatarCrop": { "x": 0.19, "y": 0.2, "size": 0.8 },
   "avatarGamma": 1.35,
   "backgroundTolerance": 0.09,
   "terminal": { "user": "devandra", "host": "arch", "since": "2023", "os": "Arch Linux", "role": "Physics student", "focus": "Cybersecurity, digital forensics" },
