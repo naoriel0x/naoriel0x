@@ -3,9 +3,10 @@
   "name": "DEVANDRA",
   "role": "Physics student exploring cybersecurity and digital forensics",
   "location": "Tangerang Selatan, Indonesia",
-  "avatarCrop": { "x": 0.19, "y": 0.2, "size": 0.8 },
-  "avatarGamma": 1.35,
-  "backgroundTolerance": 0.09,
+  "siteUrl": "https://naoriel0x.github.io/naoriel0x/",
+  "avatarCrop": null,
+  "avatarGamma": 1,
+  "backgroundMinLuma": 128,
   "terminal": { "user": "devandra", "host": "arch", "since": "2023", "os": "Arch Linux", "role": "Physics student", "focus": "Cybersecurity, digital forensics" },
   "about": [
     { "message": "Shipped Beadar, a scam free scholarship radar with link scanning", "date": "December 2026" },

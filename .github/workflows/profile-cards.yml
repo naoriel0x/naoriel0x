@@ -28,7 +28,7 @@ jobs:
       - run: node profile/render.mjs
       - name: Commit changes
         run: |
-          git add README.md profile/cards
+          git add README.md profile/cards docs
           git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

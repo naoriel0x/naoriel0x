@@ -7,6 +7,10 @@
 </p>
 
 <p align="center">
+<a href="https://naoriel0x.github.io/naoriel0x/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/console-dark.svg"><img src="profile/cards/console-light.svg" width="100%" alt="Open the interactive terminal"></picture></a>
+</p>
+
+<p align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img src="profile/cards/about-light.svg" width="100%" alt="About me: Shipped Beadar, a scam free scholarship radar with link scanning (December 2026). Shipped RAJAWALI, a security system for the Kartika Cyber Hackathon (November 2026). Built WitnessChain, top 100 project at Google JuaraVibeCoding (2026). Started my tech journey (2023)"></picture>
 </p>
 
